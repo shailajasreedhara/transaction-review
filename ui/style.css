@@ -1,0 +1,51 @@
+* {box-sizing:border-box}
+body {font:15px/1.45 system-ui,sans-serif;color:#182c3e;background:#f5f7fa}
+header {background:#122b40;color:white}
+header div,main {width:min(1100px,94%);margin:auto}
+header div,nav,footer,.row {display:flex;align-items:center;gap:12px}
+header div {height:66px}
+header b {font-size:21px}
+i {color:#66e0bf;font-size:27px;vertical-align:middle}
+header span {border-left:1px solid #547085;padding-left:14px;color:#bed1dc}
+header small {margin-left:auto;color:#aff0dd;border:1px solid #45716e;padding:4px 10px;border-radius:20px}
+main {padding:32px 0}
+h1,h2,p {margin:0 0 6px}
+h1 {font-size:32px;letter-spacing:-1px}
+p,small {color:#526579;overflow-wrap:anywhere}
+nav {margin-top:24px;gap:5px;flex-wrap:wrap}
+button,input,textarea {font:inherit;border:1px solid #d3dee7;background:white;color:inherit;border-radius:8px;padding:10px 14px}
+button {cursor:pointer;font-weight:600}
+button:enabled:hover {border-color:#167869}
+button:disabled {cursor:default;opacity:.55}
+nav button {background:none;border-color:transparent}
+nav button[aria-pressed=true],footer button:last-child {background:#096859;color:white}
+strong {margin-left:6px;font-size:13px}
+[role=status] {min-height:32px;color:#096859;padding:4px 0}
+section {display:grid;grid-template-columns:1.25fr 1fr;gap:22px;align-items:start}
+article,aside {background:white;border:1px solid #dce5eb;border-radius:14px;overflow:hidden;box-shadow:0 3px 10px #27456406}
+input {width:calc(100% - 32px);margin:16px}
+.row {width:100%;text-align:left;justify-content:space-between;padding:15px 20px;border:0;border-top:1px solid #edf1f5;border-radius:0}
+.row[aria-pressed=true] {background:#eaf7f4;box-shadow:inset 4px 0 #128370}
+.row span:last-child {text-align:right}
+.row small {display:block;margin-top:3px;font-weight:500}
+.OPEN {color:#835009}
+.CLEARED {color:#096859}
+.ESCALATED {color:#ab3441}
+aside,article>p {padding:26px}
+aside>small:first-child {letter-spacing:1.2px;font-weight:700;color:#086759}
+h2 {margin-top:14px}
+.amount {font-size:32px;font-weight:650;font-variant-numeric:tabular-nums}
+.signal {padding:16px;background:#f1f5f9;border-radius:8px;margin:22px 0}
+aside p {margin:6px 0}
+hr {border:0;border-top:1px solid #dce5eb;margin:20px 0}
+label {font-weight:650}
+textarea {display:block;width:100%;margin:8px 0 5px;min-height:95px;resize:vertical}
+footer {margin-top:24px}
+footer button {flex:1}
+@media(max-width:760px) {
+  section {grid-template-columns:1fr}
+  article {max-height:310px;overflow:auto}
+  nav button {padding:7px;font-size:13px}
+  aside {padding:18px}
+  .row {padding:12px}
+}
